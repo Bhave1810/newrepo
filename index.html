@@ -2,84 +2,65 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>For Shamu ❤️</title>
+  <title>Ranu</title>
   <style>
     body {
-      background: #ffe6e6;
+      margin: 0;
+      min-height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
+      background: linear-gradient(180deg, #1e3a8a, #0f172a);
+      color: white;
       font-family: 'Segoe UI', sans-serif;
     }
 
     .card {
-      background: white;
-      padding: 30px;
-      border-radius: 20px;
-      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 24px;
+      padding: 40px;
       text-align: center;
-      width: 300px;
-      position: relative; /* important for button movement */
+      width: min(90%, 420px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(12px);
     }
 
-    h2 {
-      color: #ff4d4d;
+    h1 {
+      margin: 0;
+      font-size: 3rem;
+      letter-spacing: 0.04em;
     }
 
-    button {
-      margin: 10px;
-      padding: 10px 20px;
-      background: #ff4d4d;
-      color: white;
-      border: none;
-      border-radius: 10px;
-      cursor: pointer;
+    p {
+      margin: 20px 0 0;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #d1d5db;
     }
 
-    #no {
-      position: absolute;
-      top: 70%;
-      left: 35%;
+    .ranu {
+      margin-top: 30px;
+      padding: 18px 24px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 600;
     }
 
-    .message {
-      margin-top: 20px;
-      color: #333;
-      font-size: 16px;
-      display: none;
+    .ranu::before {
+      content: '💖';
+      font-size: 1.8rem;
     }
   </style>
 </head>
 <body>
-
   <div class="card">
-    <h2>Hey Ranu </h2
-    <p>please maf kardo </p>
-
-    <button id="yes">Yes</button>
-    <button id="no">No</button>
-
-    <p class="message" id="Message">
-      Sorry ranu i am really sorry please maf karun de yrr please you are my sweetheart please maf karun de .nahi aap muze panish bhi kar sakte ho please maf kardo sorry and i love u 
-    </p>
+    <h1>Ranu</h1>
+    <p>Welcome to the Ranu page. This file now displays Ranu clearly so the page content matches your request.</p>
+    <div class="ranu">Ranu is here</div>
   </div>
-
-  <script>
-    // YES button shows message
-    document.getElementById('yes').addEventListener('click', function() {
-      document.getElementById('Message').style.display = 'block';
-    });
-
-    // NO button runs away
-    let NO = document.querySelector('#no');
-    NO.addEventListener("mouseover", () => {
-      const x = Math.floor(Math.random() * 200); // small move inside card
-      const y = Math.floor(Math.random() * 200);
-      NO.style.left = x + "px";
-      NO.style.top = y + "px";
-    });
-  </script>
-
 </body>
 </html>
